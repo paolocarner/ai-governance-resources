@@ -2,13 +2,17 @@
 
 Reference index for helping small SaaS companies that embed AI in their product: answering customer AI questionnaires, mapping controls, and building a lightweight AI governance framework.
 
-This repo contains **links and notes only**. The source documents are not bundled, see [SOURCES.md](SOURCES.md) for why.
+This repo holds a **private working copy** of the source documents under `sources/`, plus your own material in `docs/`. See [SOURCES.md](SOURCES.md) for licence status.
+
+**Keep this repo private.** The CSA files are marked "All rights reserved" and no redistribution licence has been verified.
 
 ## Contents
 
 | Path | Purpose |
 |---|---|
 | [SOURCES.md](SOURCES.md) | Each source document, official link, version, licence status |
+| `sources/nist/` | NIST AI 100-1 and AI 600-1 (PDF) |
+| `sources/csa/` | AICM v1.1.1, AI-CAIQ v1.1.0 (xlsx); AICM intro guidance, AI-CAIQ filling guide, STAR for AI Level 1 guide (PDF) |
 | `docs/` | Your own derived material (framework, question bank, mappings) goes here |
 
 ## Source documents covered
@@ -20,7 +24,7 @@ This repo contains **links and notes only**. The source documents are not bundle
 5. CSA "Filling in the AI-CAIQ: Instructions and Recommendations"
 6. CSA STAR for AI Level 1 Submission Guide
 
-Download the CSA files yourself from the CSA site (login required) and keep them in a local, git-ignored `sources/` folder.
+Re-download from the official links in SOURCES.md when a new version is published, and replace the copies in `sources/`.
 
 ## Suggested use
 

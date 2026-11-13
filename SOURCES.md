@@ -15,3 +15,7 @@
 - Version "v1.1.1" and the file generation date (2026-07-22) come from the filenames you hold; the CSA page I checked is titled v1.1. Confirm the exact patch version on the CSA site.
 - The two project docs (AI RMF Playbook, Regulation (EU) 2024/1689 OJ text) are not listed because I have no verified official URL for them this session.
 - CSA terms of use: https://cloudsecurityalliance.org/legal/website-terms-and-conditions/ (not confirmed to cover downloadable files).
+
+## Local copies
+
+The files are stored in `sources/nist/` and `sources/csa/`. Repo must stay private until redistribution rights are verified for each file. If it is ever made public or shared with clients, remove `sources/csa/` first.
