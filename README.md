@@ -1,7 +1,5 @@
 # AI Governance Resources
 
-> AI generated draft -- pending review (Paolo). Not for client distribution until approved in writing by the MD (Policy Sec 5.1).
-
 Reference index for helping small SaaS companies that embed AI in their product: answering customer AI questionnaires, mapping controls, and building a lightweight AI governance framework.
 
 This repo contains **links and notes only**. The source documents are not bundled, see [SOURCES.md](SOURCES.md) for why.
