@@ -4,7 +4,7 @@ Reference index for helping small SaaS companies that embed AI in their product:
 
 This repo holds a **private working copy** of the source documents under `sources/`, plus your own material in `docs/`. See [SOURCES.md](SOURCES.md) for licence status.
 
-**Keep this repo private.** The CSA files are marked "All rights reserved" and no redistribution licence has been verified.
+**NOTE BEFORE USING IT WITH CLIENTS.** The CSA files are marked "All rights reserved" and no redistribution licence has been verified.
 
 ## Contents
 
