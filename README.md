@@ -2,7 +2,7 @@
 
 Reference index for helping small SaaS companies that embed AI in their product: answering customer AI questionnaires, mapping controls, and building a lightweight AI governance framework.
 
-This repo holds a ** working copy** of the source documents under `sources/`, plus own material in `docs/`. See [SOURCES.md](SOURCES.md) for licence status.
+This repo holds a **working copy** of the source documents under `sources/`, plus own material in `docs/`. See [SOURCES.md](SOURCES.md) for licence status.
 
 **NOTE BEFORE USING IT WITH CLIENTS.** The CSA files are marked "All rights reserved" and no redistribution licence has been verified.
 
