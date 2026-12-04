@@ -24,14 +24,13 @@ This repo holds a **working copy** of the source documents under `sources/`, plu
 5. CSA "Filling in the AI-CAIQ: Instructions and Recommendations"
 6. CSA STAR for AI Level 1 Submission Guide
 
-Re-download from the official links in SOURCES.md when a new version is published, and replace the copies in `sources/`.
 
 ## Suggested use
 
 1. Read NIST AI 100-1 for the vocabulary (Govern, Map, Measure, Manage).
 2. Use AICM as the control set and AI-CAIQ as the customer-facing question set.
 3. Use NIST AI 600-1 to add generative-AI-specific risks.
-4. Write your own mappings and answers in `docs/`. Do not commit client data; use [Client]/[System]/[Sector] placeholders.
+4. Write own mappings and answers in `docs/`. 
 
 ## Status
 
